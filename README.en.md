@@ -82,7 +82,7 @@ docker run --rm -v "$PWD":/src -w /src golang:1.24 make build
          db_path: "plugins/cpa-users.db" # An absolute path is recommended
    ```
 
-3. Restart CPA and open the management panel. Select **用户 · Users · Usuarios** in the sidebar.
+3. Restart CPA and open the management panel. Select **用户 · Users** in the sidebar.
 
 ## Set up access and check usage
 

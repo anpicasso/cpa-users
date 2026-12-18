@@ -69,7 +69,7 @@ var managementRoutes = []route{
 func (a *App) managementRegistration() managementRegistrationResponse {
 	resp := managementRegistrationResponse{
 		Resources: []resourceRoute{
-			{Path: "/ui", Menu: "用户 · Users · Usuarios", Description: "管理用户、可用模型、额度与用量"},
+			{Path: "/ui", Menu: "用户 · Users", Description: "管理用户、可用模型、额度与用量"},
 			{Path: "/me", Description: "用户自助查询页"},
 			{Path: "/me/data", Description: "用户自助查询数据"},
 		},

@@ -80,7 +80,7 @@ docker run --rm -v "$PWD":/src -w /src golang:1.24 make build
          db_path: "plugins/cpa-users.db" # 建议改成绝对路径
    ```
 
-3. 重启 CPA，打开管理中心，左侧栏会出现「用户分发」。
+3. 重启 CPA，打开管理中心，左侧栏会出现「用户 · Users」。
 
 ## 使用流程
 
